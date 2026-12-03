@@ -13,7 +13,7 @@
 
 	"compatibility": {
 		"minimum": "10",
-		"verified": "11.315"
+		"verified": "14.371"
 	},
 	"packs": [{
 			"name": "character-sheets",
